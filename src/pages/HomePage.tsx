@@ -13,7 +13,7 @@ export function HomePage() {
     <header className="relative z-10 mx-auto flex max-w-7xl items-center justify-between px-5 py-5 sm:px-8">
       <Brand />
       <nav className="hidden items-center gap-8 text-sm font-medium text-forest/70 dark:text-cream/70 md:flex"><a href="#features">المزايا</a><a href="#how">كيف تعمل؟</a><a href="#promise">خصوصيتك</a></nav>
-      <div className="flex items-center gap-2 sm:gap-3"><Link to="/login" className="button-text hidden sm:inline-flex">تسجيل الدخول</Link><Link to="/register" className="button-primary !text-white !px-4 !py-2.5 text-xs sm:!px-5 sm:text-sm">ابدئ مجاناً <ChevronLeft size={16} /></Link></div>
+      <div className="flex items-center gap-2 sm:gap-3"><Link to="/login" className="button-text hidden sm:inline-flex">تسجيل الدخول</Link><Link to="/register" className="button-primary !text-white !px-4 !py-2.5 text-xs sm:!px-5 sm:text-sm">ابدء مجاناً <ChevronLeft size={16} /></Link></div>
     </header>
 
     <main>
