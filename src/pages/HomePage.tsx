@@ -13,7 +13,7 @@ export function HomePage() {
     <header className="relative z-10 mx-auto flex max-w-7xl items-center justify-between px-5 py-5 sm:px-8">
       <Brand />
       <nav className="hidden items-center gap-8 text-sm font-medium text-forest/70 dark:text-cream/70 md:flex"><a href="#features">المزايا</a><a href="#how">كيف تعمل؟</a><a href="#promise">خصوصيتك</a></nav>
-      <div className="flex items-center gap-2 sm:gap-3"><Link to="/login" className="button-text hidden sm:inline-flex">تسجيل الدخول</Link><Link to="/register" className="button-primary !px-4 !py-2.5 text-xs sm:!px-5 sm:text-sm">ابدئي مجاناً <ChevronLeft size={16} /></Link></div>
+      <div className="flex items-center gap-2 sm:gap-3"><Link to="/login" className="button-text hidden sm:inline-flex">تسجيل الدخول</Link><Link to="/register" className="button-primary !px-4 !py-2.5 text-xs sm:!px-5 sm:text-sm color">ابدئي مجاناً <ChevronLeft size={16} /></Link></div>
     </header>
 
     <main>
@@ -22,7 +22,7 @@ export function HomePage() {
           <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-forest/10 bg-white/60 px-3 py-1.5 text-xs font-medium text-forest/80 dark:border-white/10 dark:bg-white/5 dark:text-cream/80"><Sparkles size={14} className="text-[#b39400]" /> توازنك المالي يبدأ من هنا</div>
           <h1 className="max-w-2xl text-4xl font-bold leading-[1.35] tracking-tight sm:text-5xl lg:text-[60px]">أموالك تستحق<br /><span className="relative inline-block">قصة أجمل<svg className="absolute -bottom-2 left-0 -z-10 w-full" height="13" viewBox="0 0 300 13" fill="none"><path d="M4 8.5C65 2.5 196 2.5 294 8.5" stroke="#ffd60a" strokeWidth="8" strokeLinecap="round" /></svg></span></h1>
           <p className="mt-6 max-w-lg text-base leading-8 text-forest/70 dark:text-cream/65 sm:text-lg">مع نماء، تابعي مصاريفك بهدوء، نظّمي ميزانيتك، وخلي كل قرار مالي يقرّبك من أهدافك.</p>
-          <div className="mt-8 flex flex-wrap items-center gap-4"><Link to="/register" className="button-primary !px-6 !py-3.5">أنشئي حسابك <ArrowLeft size={17} /></Link><a href="#features" className="button-text">اكتشفي نماء <ArrowDownLeft size={16} /></a></div>
+          <div className="mt-8 flex flex-wrap items-center gap-4"><Link to="/register" className="button-primary !px-6 !py-3.5 color">أنشئي حسابك <ArrowLeft size={17} /></Link><a href="#features" className="button-text">اكتشفي نماء <ArrowDownLeft size={16} /></a></div>
           <div className="mt-10 flex items-center gap-3 text-xs text-forest/60 dark:text-cream/50"><div className="flex -space-x-2 space-x-reverse">{["م", "س", "ل"].map((char, index) => <span key={index} className={`flex h-8 w-8 items-center justify-center rounded-full border-2 border-cream text-xs font-bold dark:border-[#10251f] ${index === 0 ? "bg-[#d6e4c9]" : index === 1 ? "bg-[#f0cfaa]" : "bg-[#d8d1e8]"}`}>{char}</span>)}</div><span>خطوات صغيرة، ووعي أكبر كل يوم</span></div>
         </div>
         <div className="relative mx-auto w-full max-w-[530px] lg:mr-auto">
