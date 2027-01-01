@@ -1,0 +1,1 @@
+import{p as e}from"./index-B8v6lsds.js";var t={name:`arrow-down-left`,size:24,node:[[`path`,{d:`M17 7 7 17`,key:`15tmo1`}],[`path`,{d:`M17 17H7V7`,key:`1org7z`}]]};t.node;var n=e(t),r={name:`arrow-up-left`,size:24,node:[[`path`,{d:`M7 17V7h10`,key:`11bw93`}],[`path`,{d:`M17 17 7 7`,key:`2786uv`}]]};r.node;var i=e(r);export{n,i as t};
